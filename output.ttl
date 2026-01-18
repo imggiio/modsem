@@ -1,0 +1,901 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#> .
+@prefix ns2: <http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns2:GiocoConAbbonamento a owl:Class ;
+    rdfs:label "Subscription Game"@en,
+        "Gioco Con Abbonamento"@it ;
+    rdfs:comment "Ontology entity: Gioco Con Abbonamento."@en,
+        "Entità dell'ontologia: Gioco Con Abbonamento."@it ;
+    rdfs:subClassOf ns2:GiocoConClassificazione,
+        ns1:Videogioco ;
+    owl:equivalentClass [ a owl:Class ;
+            rdfs:label "N7b063fc7ddf14d818c33e4f2388570eab5"@en,
+                "N7b063fc7ddf14d818c33e4f2388570eab5"@it ;
+            rdfs:comment "Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab5."@en,
+                "Entità dell'ontologia: N7b063fc7ddf14d818c33e4f2388570eab5."@it ;
+            owl:intersectionOf ( ns1:Videogioco [ a owl:Restriction ;
+                        owl:onProperty ns1:haOfferta ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                rdfs:label "N7b063fc7ddf14d818c33e4f2388570eab7"@en,
+                                    "N7b063fc7ddf14d818c33e4f2388570eab7"@it ;
+                                rdfs:comment "Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab7."@en,
+                                    "Entità dell'ontologia: N7b063fc7ddf14d818c33e4f2388570eab7."@it ;
+                                owl:intersectionOf ( ns1:Abbonamento ns1:OffertaCommerciale ) ] ] ) ] .
+
+ns2:GiocoMultiPiattaforma a owl:Class ;
+    rdfs:label "Multi Platform Game"@en,
+        "Gioco Multi Piattaforma"@it ;
+    rdfs:comment "Ontology entity: Gioco Multi Piattaforma."@en,
+        "Entità dell'ontologia: Gioco Multi Piattaforma."@it ;
+    owl:equivalentClass [ a owl:Class ;
+            rdfs:label "N7b063fc7ddf14d818c33e4f2388570eab16"@en,
+                "N7b063fc7ddf14d818c33e4f2388570eab16"@it ;
+            rdfs:comment "Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab16."@en,
+                "Entità dell'ontologia: N7b063fc7ddf14d818c33e4f2388570eab16."@it ;
+            owl:intersectionOf ( ns1:Videogioco [ a owl:Restriction ;
+                        owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+                        owl:onClass ns1:Piattaforma ;
+                        owl:onProperty ns1:disponibileSu ] ) ] .
+
+ns2:Microsoft a ns1:Agente,
+        ns1:Organizzazione,
+        owl:NamedIndividual ;
+    rdfs:label "Microsoft"@en,
+        "Microsoft"@it ;
+    ns1:haSedeIn ns2:Washington ;
+    rdfs:comment "Ontology entity: Microsoft."@en,
+        "Entità dell'ontologia: Microsoft."@it .
+
+ns2:OffertaFifaStandard a ns1:ContestoCommerciale,
+        ns1:OffertaCommerciale,
+        owl:NamedIndividual ;
+    rdfs:label "Offerta Fifa Standard"@en,
+        "Offerta Fifa Standard"@it ;
+    ns1:limitatoARegione ns1:Europa ;
+    ns1:offertaDi ns2:FIFA25 ;
+    ns1:prezzo "69.99"^^xsd:float ;
+    rdfs:comment "Ontology entity: Offerta Fifa Standard."@en,
+        "Entità dell'ontologia: Offerta Fifa Standard."@it .
+
+ns2:OffertaMinecraftBedRock a ns1:ContestoCommerciale,
+        ns1:OffertaCommerciale,
+        owl:NamedIndividual ;
+    rdfs:label "Offerta Minecraft Bed Rock"@en,
+        "Offerta Minecraft Bed Rock"@it ;
+    ns1:limitatoARegione ns1:NordAmerica ;
+    ns1:offertaDi ns2:Minecraft ;
+    ns1:prezzo "29.99"^^xsd:float ;
+    rdfs:comment "Ontology entity: Offerta Minecraft Bed Rock."@en,
+        "Entità dell'ontologia: Offerta Minecraft Bed Rock."@it .
+
+ns2:OffertaMinecraftJava a ns1:ContestoCommerciale,
+        ns1:OffertaCommerciale,
+        owl:NamedIndividual ;
+    rdfs:label "Offerta Minecraft Java"@en,
+        "Offerta Minecraft Java"@it ;
+    ns1:limitatoARegione ns1:Europa ;
+    ns1:offertaDi ns2:Minecraft ;
+    ns1:prezzo "26.95"^^xsd:float ;
+    rdfs:comment "Ontology entity: Offerta Minecraft Java."@en,
+        "Entità dell'ontologia: Offerta Minecraft Java."@it .
+
+ns2:OffertaWitcher3GOTY a ns1:ContestoCommerciale,
+        ns1:OffertaCommerciale,
+        owl:NamedIndividual ;
+    rdfs:label "Offerta Witcher3GOTY"@en,
+        "Offerta Witcher3GOTY"@it ;
+    ns1:limitatoARegione ns1:Europa ;
+    ns1:offertaDi ns2:TheWitcher3 ;
+    ns1:prezzo "49.99"^^xsd:float ;
+    rdfs:comment "Ontology entity: Offerta Witcher3GOTY."@en,
+        "Entità dell'ontologia: Offerta Witcher3GOTY."@it .
+
+ns2:StoreGrande a owl:Class ;
+    rdfs:label "Store Large"@en,
+        "Store Grande"@it ;
+    rdfs:comment "Ontology entity: Store Grande."@en,
+        "Entità dell'ontologia: Store Grande."@it ;
+    rdfs:subClassOf ns1:Store ;
+    owl:equivalentClass [ a owl:Class ;
+            rdfs:label "N7b063fc7ddf14d818c33e4f2388570eab20"@en,
+                "N7b063fc7ddf14d818c33e4f2388570eab20"@it ;
+            rdfs:comment "Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab20."@en,
+                "Entità dell'ontologia: N7b063fc7ddf14d818c33e4f2388570eab20."@it ;
+            owl:intersectionOf ( ns1:Store [ a owl:Restriction ;
+                        owl:minQualifiedCardinality "100"^^xsd:nonNegativeInteger ;
+                        owl:onClass ns1:Videogioco ;
+                        owl:onProperty ns1:distribuisce ] ) ] .
+
+ns2:disponibileIn a owl:ObjectProperty ;
+    rdfs:label "Available In"@en,
+        "Disponibile In"@it ;
+    rdfs:comment "Ontology entity: Disponibile In."@en,
+        "Entità dell'ontologia: Disponibile In."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:RegioneGeografica ;
+    owl:inverseOf ns2:haDisponibili ;
+    owl:propertyChainAxiom ( ns1:distribuitoDa ns1:haSedeIn ),
+        ( ns1:haOfferta ns1:limitatoARegione ) .
+
+<http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-23> a owl:Ontology ;
+    rdfs:label "Video Game Distribution Ontology"@en,
+        "Ontologia per la Distribuzione dei Videogiochi"@it ;
+    dcterms:creator "Daniele Calisti"@it,
+        "Giorgia Canova"@it ;
+    dcterms:description "Domain ontology to represent video games, stores, commercial offers, licenses, hardware platforms and regional distribution constraints."@en,
+        "Ontologia di dominio per rappresentare videogiochi, store, offerte commerciali, licenze, piattaforme hardware e vincoli territoriali di distribuzione."@it ;
+    dcterms:issued "2026-01-18"^^xsd:date ;
+    dcterms:title "Ontology for digital and physical video game distribution"@en,
+        "Ontologia per la distribuzione digitale e fisica dei videogiochi"@it ;
+    vann:preferredNamespacePrefix "vg" ;
+    vann:preferredNamespaceUri "http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-23#" .
+
+ns1:ConsolePortatile a owl:Class ;
+    rdfs:label "Portable Console"@en,
+        "Console Portatile"@it ;
+    rdfs:comment "Ontology entity: Console Portatile."@en,
+        "Entità dell'ontologia: Console Portatile."@it ;
+    rdfs:subClassOf ns1:Console .
+
+ns1:Designer a owl:Class ;
+    rdfs:label "Designer"@en,
+        "Designer"@it ;
+    rdfs:comment "Ontology entity: Designer."@en,
+        "Entità dell'ontologia: Designer."@it ;
+    rdfs:subClassOf ns1:PersonaFisica .
+
+ns1:EspansioneDLC a owl:Class ;
+    rdfs:label "DLC expansion"@en,
+        "Espansione DLC"@it ;
+    rdfs:comment "Ontology entity: Espansione DLC."@en,
+        "Entità dell'ontologia: Espansione DLC."@it ;
+    rdfs:subClassOf ns2:GiocoConClassificazione,
+        ns1:Videogioco .
+
+ns1:EventoPromozionale a owl:Class ;
+    rdfs:label "Promotional event"@en,
+        "Evento Promozionale"@it ;
+    rdfs:comment "Ontology entity: Evento Promozionale."@en,
+        "Entità dell'ontologia: Evento Promozionale."@it ;
+    rdfs:subClassOf ns1:OffertaCommerciale .
+
+ns1:FromSoftwareTeam a ns1:Agente,
+        ns1:PersonaFisica,
+        ns1:Sviluppatore,
+        owl:NamedIndividual ;
+    rdfs:label "From Software Team"@en,
+        "From Software Team"@it ;
+    rdfs:comment "Ontology entity: From Software Team."@en,
+        "Entità dell'ontologia: From Software Team."@it .
+
+ns1:RatingESRB a owl:Class ;
+    rdfs:label "ESRB rating"@en,
+        "Rating ESRB"@it ;
+    rdfs:comment "Ontology entity: Rating ESRB."@en,
+        "Entità dell'ontologia: Rating ESRB."@it ;
+    rdfs:subClassOf ns1:ElementoDiClassificazione .
+
+ns1:RatingUSK a owl:Class ;
+    rdfs:label "USK Rating"@en,
+        "Rating USK"@it ;
+    rdfs:comment "Ontology entity: Rating USK."@en,
+        "Entità dell'ontologia: Rating USK."@it ;
+    rdfs:subClassOf ns1:ElementoDiClassificazione .
+
+ns1:VideogiocoFisico a owl:Class ;
+    rdfs:label "Physics Video Game"@en,
+        "Videogioco Fisico"@it ;
+    rdfs:comment "Ontology entity: Videogioco Fisico."@en,
+        "Entità dell'ontologia: Videogioco Fisico."@it ;
+    rdfs:subClassOf ns2:GiocoConClassificazione,
+        ns1:Videogioco .
+
+ns1:XboxGamePass a ns1:Abbonamento,
+        ns1:ContestoCommerciale,
+        ns1:Licenza,
+        owl:NamedIndividual ;
+    rdfs:label "Xbox Game Pass"@en,
+        "Xbox Game Pass"@it ;
+    rdfs:comment "Ontology entity: Xbox Game Pass."@en,
+        "Entità dell'ontologia: Xbox Game Pass."@it .
+
+ns1:classificaGioco a owl:ObjectProperty ;
+    rdfs:label "Game Ranking"@en,
+        "Classifica Gioco"@it ;
+    rdfs:comment "Ontology entity: Classifica Gioco."@en,
+        "Entità dell'ontologia: Classifica Gioco."@it ;
+    rdfs:domain ns1:ElementoDiClassificazione ;
+    rdfs:range ns1:Videogioco ;
+    owl:inverseOf ns1:haRating .
+
+ns1:codiceIdentificativo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "Identification Code"@en,
+        "Codice Identificativo"@it ;
+    rdfs:comment "Ontology entity: Codice Identificativo."@en,
+        "Entità dell'ontologia: Codice Identificativo."@it ;
+    rdfs:domain ns1:Piattaforma ;
+    rdfs:range xsd:string .
+
+ns1:contieneOfferte a owl:ObjectProperty ;
+    rdfs:label "Contains Offers"@en,
+        "Contiene Offerte"@it ;
+    rdfs:comment "Ontology entity: Contiene Offerte."@en,
+        "Entità dell'ontologia: Contiene Offerte."@it ;
+    rdfs:domain ns1:RegioneGeografica ;
+    rdfs:range ns1:OffertaCommerciale ;
+    owl:inverseOf ns1:limitatoARegione .
+
+ns1:dataPubblicazione a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "Publication Date"@en,
+        "Data Pubblicazione"@it ;
+    rdfs:comment "Ontology entity: Data Pubblicazione."@en,
+        "Entità dell'ontologia: Data Pubblicazione."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range xsd:string .
+
+ns1:haSviluppato a owl:ObjectProperty ;
+    rdfs:label "He Developed"@en,
+        "Ha Sviluppato"@it ;
+    rdfs:comment "Ontology entity: Ha Sviluppato."@en,
+        "Entità dell'ontologia: Ha Sviluppato."@it ;
+    rdfs:domain ns1:Sviluppatore ;
+    rdfs:range ns1:Videogioco ;
+    owl:inverseOf ns1:sviluppatoDa .
+
+ns1:prezzo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "Price"@en,
+        "Prezzo"@it ;
+    rdfs:comment "Ontology entity: Prezzo."@en,
+        "Entità dell'ontologia: Prezzo."@it ;
+    rdfs:domain ns1:OffertaCommerciale ;
+    rdfs:range xsd:float .
+
+ns1:pubblica a owl:ObjectProperty ;
+    rdfs:label "Publish"@en,
+        "Pubblica"@it ;
+    rdfs:comment "Ontology entity: Pubblica."@en,
+        "Entità dell'ontologia: Pubblica."@it ;
+    rdfs:domain ns1:Publisher ;
+    rdfs:range ns1:Videogioco ;
+    owl:inverseOf ns1:pubblicatoDa .
+
+ns1:richiedeLicenza a owl:ObjectProperty ;
+    rdfs:label "Requires License"@en,
+        "Richiede Licenza"@it ;
+    rdfs:comment "Ontology entity: Richiede Licenza."@en,
+        "Entità dell'ontologia: Richiede Licenza."@it ;
+    rdfs:domain ns1:OffertaCommerciale ;
+    rdfs:range ns1:Licenza .
+
+ns1:urlStore a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "Url Store"@en,
+        "Url Store"@it ;
+    rdfs:comment "Ontology entity: Url Store."@en,
+        "Entità dell'ontologia: Url Store."@it ;
+    rdfs:domain ns1:Store ;
+    rdfs:range xsd:anyURI .
+
+owl:equivalentClass a owl:AnnotationProperty .
+
+ns2:CDProjektRed a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "CDProjekt Red"@en,
+        "CDProjekt Red"@it ;
+    ns1:haSedeIn ns2:Polonia ;
+    rdfs:comment "Ontology entity: CDProjekt Red."@en,
+        "Entità dell'ontologia: CDProjekt Red."@it .
+
+ns2:CDProjektRedDev a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:PersonaFisica,
+        ns1:Sviluppatore,
+        owl:NamedIndividual ;
+    rdfs:label "CDProjekt Red Dev"@en,
+        "CDProjekt Red Dev"@it ;
+    ns1:haSedeIn ns2:Polonia ;
+    rdfs:comment "Ontology entity: CDProjekt Red Dev."@en,
+        "Entità dell'ontologia: CDProjekt Red Dev."@it .
+
+ns2:EASport a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:PersonaFisica,
+        ns1:Sviluppatore,
+        owl:NamedIndividual ;
+    rdfs:label "EASport"@en,
+        "EASport"@it ;
+    ns1:haSedeIn ns2:California ;
+    rdfs:comment "Ontology entity: EASport."@en,
+        "Entità dell'ontologia: EASport."@it .
+
+ns2:ElectronicArts a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Electronic Arts"@en,
+        "Electronic Arts"@it ;
+    ns1:haSedeIn ns2:California ;
+    rdfs:comment "Ontology entity: Electronic Arts."@en,
+        "Entità dell'ontologia: Electronic Arts."@it .
+
+ns2:FIFA25 a ns2:GiocoConClassificazione,
+        ns1:Videogioco,
+        owl:NamedIndividual ;
+    rdfs:label "FIFA25"@en,
+        "FIFA25"@it ;
+    ns1:dataPubblicazione "2024-09-29" ;
+    ns1:disponibileSu ns1:PS5,
+        ns1:PcWindows,
+        ns1:Xbox ;
+    ns1:distribuitoDa ns1:PlayStationStore,
+        ns1:Steam ;
+    ns1:haRating ns1:PEGI_3 ;
+    ns1:pubblicatoDa ns2:ElectronicArts ;
+    ns1:sviluppatoDa ns2:EASport ;
+    rdfs:comment "Ontology entity: FIFA25."@en,
+        "Entità dell'ontologia: FIFA25."@it .
+
+ns2:MicrosoftStore a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:Store,
+        owl:NamedIndividual ;
+    rdfs:label "Microsoft Store"@en,
+        "Microsoft Store"@it ;
+    ns1:haSedeIn ns2:Washington ;
+    rdfs:comment "Ontology entity: Microsoft Store."@en,
+        "Entità dell'ontologia: Microsoft Store."@it .
+
+ns2:Svezia a ns2:GiocoConClassificazione,
+        ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        ns1:Videogioco,
+        owl:NamedIndividual ;
+    rdfs:label "Svezia"@en,
+        "Svezia"@it ;
+    ns2:disponibileIn ns1:Europa ;
+    ns1:haRating ns1:PEGI_7 ;
+    ns1:pubblicatoDa ns2:MojangStudios ;
+    ns1:sviluppatoDa ns2:MojangStudios ;
+    rdfs:comment "Ontology entity: Svezia."@en,
+        "Entità dell'ontologia: Svezia."@it .
+
+ns2:TheWitcher3 a ns2:GiocoConClassificazione,
+        ns1:Videogioco,
+        ns1:VideogiocoDigitale,
+        owl:NamedIndividual ;
+    rdfs:label "The Witcher3"@en,
+        "The Witcher3"@it ;
+    ns1:dataPubblicazione "2015-05-19" ;
+    ns1:disponibileSu ns1:PS5,
+        ns1:PcWindows,
+        ns1:Xbox ;
+    ns1:distribuitoDa ns1:Steam ;
+    ns1:haRating ns1:PEGI18 ;
+    ns1:pubblicatoDa ns2:CDProjektRed ;
+    ns1:sviluppatoDa ns2:CDProjektRedDev ;
+    rdfs:comment "Ontology entity: The Witcher3."@en,
+        "Entità dell'ontologia: The Witcher3."@it .
+
+ns2:haDisponibili a owl:ObjectProperty ;
+    rdfs:label "Has Available"@en,
+        "Ha Disponibili"@it ;
+    rdfs:comment "Ontology entity: Ha Disponibili."@en,
+        "Entità dell'ontologia: Ha Disponibili."@it ;
+    rdfs:domain ns1:RegioneGeografica ;
+    rdfs:range ns1:Videogioco .
+
+ns1:BandaiNamco a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Bandai Namco"@en,
+        "Bandai Namco"@it ;
+    ns1:haSedeIn ns1:Giappone ;
+    rdfs:comment "Ontology entity: Bandai Namco."@en,
+        "Entità dell'ontologia: Bandai Namco."@it .
+
+ns1:Giappone a ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        owl:NamedIndividual ;
+    rdfs:label "Giappone"@en,
+        "Giappone"@it ;
+    rdfs:comment "Ontology entity: Giappone."@en,
+        "Entità dell'ontologia: Giappone."@it .
+
+ns1:HidetakaMiyazaki a ns1:Agente,
+        ns1:PersonaFisica,
+        ns1:Sviluppatore,
+        owl:NamedIndividual ;
+    rdfs:label "Hidetaka Miyazaki"@en,
+        "Hidetaka Miyazaki"@it ;
+    rdfs:comment "Ontology entity: Hidetaka Miyazaki."@en,
+        "Entità dell'ontologia: Hidetaka Miyazaki."@it .
+
+ns1:LicenzaPermanente a owl:Class ;
+    rdfs:label "Permanent License"@en,
+        "Licenza Permanente"@it ;
+    rdfs:comment "Ontology entity: Licenza Permanente."@en,
+        "Entità dell'ontologia: Licenza Permanente."@it ;
+    rdfs:subClassOf ns1:Licenza .
+
+ns1:LicenzaPermanenteSteam a ns1:ContestoCommerciale,
+        ns1:Licenza,
+        ns1:LicenzaPermanente,
+        owl:NamedIndividual ;
+    rdfs:label "Licenza Permanente Steam"@en,
+        "Licenza Permanente Steam"@it ;
+    rdfs:comment "Ontology entity: Licenza Permanente Steam."@en,
+        "Entità dell'ontologia: Licenza Permanente Steam."@it .
+
+ns1:OffertaEldenRingStandard a ns1:ContestoCommerciale,
+        ns1:OffertaCommerciale,
+        owl:NamedIndividual ;
+    rdfs:label "Offerta Elden Ring Standard"@en,
+        "Offerta Elden Ring Standard"@it ;
+    ns1:limitatoARegione ns1:Europa,
+        ns1:NordAmerica ;
+    ns1:offertaDi ns1:EldenRing ;
+    ns1:prezzo "59.99"^^xsd:float ;
+    ns1:richiedeLicenza ns1:EldenRing,
+        ns1:LicenzaPermanenteSteam ;
+    rdfs:comment "Ontology entity: Offerta Elden Ring Standard."@en,
+        "Entità dell'ontologia: Offerta Elden Ring Standard."@it .
+
+ns1:PC a owl:Class ;
+    rdfs:label "PC"@en,
+        "PC"@it ;
+    rdfs:comment "Ontology entity: PC."@en,
+        "Entità dell'ontologia: PC."@it ;
+    rdfs:subClassOf ns1:Piattaforma .
+
+ns1:PEGI_12 a ns1:ElementoDiClassificazione,
+        ns1:RatingPEGI,
+        owl:NamedIndividual ;
+    rdfs:label "PEGI 12"@en,
+        "PEGI 12"@it ;
+    rdfs:comment "Ontology entity: PEGI 12."@en,
+        "Entità dell'ontologia: PEGI 12."@it .
+
+ns1:PEGI_18 a ns1:ElementoDiClassificazione,
+        ns1:RatingPEGI,
+        owl:NamedIndividual ;
+    rdfs:label "PEGI 18"@en,
+        "PEGI 18"@it ;
+    rdfs:comment "Ontology entity: PEGI 18."@en,
+        "Entità dell'ontologia: PEGI 18."@it .
+
+ns1:USA a ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        owl:NamedIndividual ;
+    rdfs:label "USA"@en,
+        "USA"@it ;
+    rdfs:comment "Ontology entity: USA."@en,
+        "Entità dell'ontologia: USA."@it .
+
+ns1:disponibileSu a owl:ObjectProperty ;
+    rdfs:label "Available On"@en,
+        "Disponibile Su"@it ;
+    rdfs:comment "Ontology entity: Disponibile Su."@en,
+        "Entità dell'ontologia: Disponibile Su."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:Piattaforma ;
+    owl:inverseOf ns1:ospita .
+
+ns1:distribuisce a owl:ObjectProperty ;
+    rdfs:label "Distributes"@en,
+        "Distribuisce"@it ;
+    rdfs:comment "Ontology entity: Distribuisce."@en,
+        "Entità dell'ontologia: Distribuisce."@it ;
+    owl:inverseOf ns1:distribuitoDa .
+
+ns1:haSedeIn a owl:ObjectProperty ;
+    rdfs:label "It is based in"@en,
+        "Ha Sede In"@it ;
+    rdfs:comment "Ontology entity: Ha Sede In."@en,
+        "Entità dell'ontologia: Ha Sede In."@it ;
+    rdfs:domain ns1:Organizzazione ;
+    rdfs:range ns1:RegioneGeografica ;
+    owl:inverseOf ns1:ospitaOrganizzazione .
+
+ns1:offertaDi a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "Offer By"@en,
+        "Offerta Di"@it ;
+    rdfs:comment "Ontology entity: Offerta Di."@en,
+        "Entità dell'ontologia: Offerta Di."@it ;
+    rdfs:domain ns1:OffertaCommerciale ;
+    rdfs:range ns1:Videogioco .
+
+ns1:ospita a owl:ObjectProperty ;
+    rdfs:label "Host"@en,
+        "Ospita"@it ;
+    rdfs:comment "Ontology entity: Ospita."@en,
+        "Entità dell'ontologia: Ospita."@it ;
+    rdfs:domain ns1:Piattaforma ;
+    rdfs:range ns1:Videogioco .
+
+ns1:ospitaOrganizzazione a owl:ObjectProperty ;
+    rdfs:label "Hosts Organization"@en,
+        "Ospita Organizzazione"@it ;
+    rdfs:comment "Ontology entity: Ospita Organizzazione."@en,
+        "Entità dell'ontologia: Ospita Organizzazione."@it ;
+    rdfs:domain ns1:RegioneGeografica ;
+    rdfs:range ns1:Organizzazione .
+
+ns1:pubblicatoDa a owl:ObjectProperty ;
+    rdfs:label "Published By"@en,
+        "Pubblicato Da"@it ;
+    rdfs:comment "Ontology entity: Pubblicato Da."@en,
+        "Entità dell'ontologia: Pubblicato Da."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:Publisher .
+
+ns1:sviluppatoDa a owl:ObjectProperty ;
+    rdfs:label "Developed By"@en,
+        "Sviluppato Da"@it ;
+    rdfs:comment "Ontology entity: Sviluppato Da."@en,
+        "Entità dell'ontologia: Sviluppato Da."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:Sviluppatore .
+
+ns2:California a ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        owl:NamedIndividual ;
+    rdfs:label "California"@en,
+        "California"@it ;
+    rdfs:comment "Ontology entity: California."@en,
+        "Entità dell'ontologia: California."@it .
+
+ns2:Minecraft a ns2:GiocoConClassificazione,
+        ns1:Videogioco,
+        owl:NamedIndividual ;
+    rdfs:label "Minecraft"@en,
+        "Minecraft"@it ;
+    ns2:disponibileIn ns1:Europa ;
+    ns1:dataPubblicazione "22-11-18"^^rdf:langString ;
+    ns1:disponibileSu ns1:PS5,
+        ns1:PcWindows,
+        ns1:Xbox ;
+    ns1:distribuitoDa ns2:MicrosoftStore ;
+    ns1:haRating ns1:PEGI_7 ;
+    ns1:pubblicatoDa ns2:MojangStudios ;
+    ns1:sviluppatoDa ns2:MojangStudios ;
+    rdfs:comment "Ontology entity: Minecraft."@en,
+        "Entità dell'ontologia: Minecraft."@it .
+
+ns2:Polonia a ns2:GiocoConClassificazione,
+        ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        ns1:Videogioco,
+        owl:NamedIndividual ;
+    rdfs:label "Polonia"@en,
+        "Polonia"@it ;
+    ns1:haRating ns1:PEGI18 ;
+    rdfs:comment "Ontology entity: Polonia."@en,
+        "Entità dell'ontologia: Polonia."@it .
+
+ns2:Washington a ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        owl:NamedIndividual ;
+    rdfs:label "Washington"@en,
+        "Washington"@it ;
+    rdfs:comment "Ontology entity: Washington."@en,
+        "Entità dell'ontologia: Washington."@it .
+
+ns1:Abbonamento a owl:Class ;
+    rdfs:label "Subscription"@en,
+        "Abbonamento"@it ;
+    rdfs:comment "Ontology entity: Abbonamento."@en,
+        "Entità dell'ontologia: Abbonamento."@it ;
+    rdfs:subClassOf ns1:Licenza .
+
+ns1:ConsoleFissa a owl:Class ;
+    rdfs:label "Fixed Console"@en,
+        "Console Fissa"@it ;
+    rdfs:comment "Ontology entity: Console Fissa."@en,
+        "Entità dell'ontologia: Console Fissa."@it ;
+    rdfs:subClassOf ns1:Console .
+
+ns1:EldenRing a ns2:GiocoConClassificazione,
+        ns1:Videogioco,
+        ns1:VideogiocoDigitale,
+        owl:NamedIndividual ;
+    rdfs:label "Elden Ring"@en,
+        "Elden Ring"@it ;
+    ns1:dataPubblicazione "2022-02-25" ;
+    ns1:disponibileSu ns1:PS5,
+        ns1:PcWindows,
+        ns1:Xbox ;
+    ns1:distribuitoDa ns1:PlayStationStore,
+        ns1:Steam ;
+    ns1:haOfferta ns1:OffertaEldenRingStandard ;
+    ns1:haRating ns1:PEGI_16 ;
+    ns1:pubblicatoDa ns1:BandaiNamco ;
+    ns1:sviluppatoDa ns1:HidetakaMiyazaki ;
+    rdfs:comment "Ontology entity: Elden Ring."@en,
+        "Entità dell'ontologia: Elden Ring."@it .
+
+ns1:NordAmerica a owl:NamedIndividual ;
+    rdfs:label "Nord America"@en,
+        "Nord America"@it ;
+    rdfs:comment "Ontology entity: Nord America."@en,
+        "Entità dell'ontologia: Nord America."@it .
+
+ns1:PEGI18 a ns1:ElementoDiClassificazione,
+        owl:NamedIndividual ;
+    rdfs:label "PEGI18"@en,
+        "PEGI18"@it ;
+    rdfs:comment "Ontology entity: PEGI18."@en,
+        "Entità dell'ontologia: PEGI18."@it .
+
+ns1:PEGI_16 a ns1:ElementoDiClassificazione,
+        ns1:RatingPEGI,
+        owl:NamedIndividual ;
+    rdfs:label "PEGI 16"@en,
+        "PEGI 16"@it ;
+    rdfs:comment "Ontology entity: PEGI 16."@en,
+        "Entità dell'ontologia: PEGI 16."@it .
+
+ns1:PEGI_3 a ns1:ElementoDiClassificazione,
+        ns1:RatingPEGI,
+        owl:NamedIndividual ;
+    rdfs:label "PEGI 3"@en,
+        "PEGI 3"@it ;
+    rdfs:comment "Ontology entity: PEGI 3."@en,
+        "Entità dell'ontologia: PEGI 3."@it .
+
+ns1:PlayStationStore a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:Store,
+        owl:NamedIndividual ;
+    rdfs:label "Play Station Store"@en,
+        "Play Station Store"@it ;
+    ns1:codiceIdentificativo "PS5_2020" ;
+    rdfs:comment "Ontology entity: Play Station Store."@en,
+        "Entità dell'ontologia: Play Station Store."@it .
+
+ns1:VideogiocoDigitale a owl:Class ;
+    rdfs:label "Digital Video Game"@en,
+        "Videogioco Digitale"@it ;
+    rdfs:comment "Ontology entity: Videogioco Digitale."@en,
+        "Entità dell'ontologia: Videogioco Digitale."@it ;
+    rdfs:subClassOf ns2:GiocoConClassificazione,
+        ns1:Videogioco .
+
+ns1:distribuitoDa a owl:ObjectProperty ;
+    rdfs:label "Distributed By"@en,
+        "Distribuito Da"@it ;
+    rdfs:comment "Ontology entity: Distribuito Da."@en,
+        "Entità dell'ontologia: Distribuito Da."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:Organizzazione .
+
+ns1:haOfferta a owl:ObjectProperty ;
+    rdfs:label "Has Offer"@en,
+        "Ha Offerta"@it ;
+    rdfs:comment "Ontology entity: Ha Offerta."@en,
+        "Entità dell'ontologia: Ha Offerta."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:OffertaCommerciale ;
+    owl:inverseOf ns1:offertaDi .
+
+ns1:haRating a owl:ObjectProperty ;
+    rdfs:label "It has Rating"@en,
+        "Ha Rating"@it ;
+    rdfs:comment "Ontology entity: Ha Rating."@en,
+        "Entità dell'ontologia: Ha Rating."@it ;
+    rdfs:domain ns1:Videogioco ;
+    rdfs:range ns1:ElementoDiClassificazione .
+
+ns1:limitatoARegione a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "Limited to Region"@en,
+        "Limitato ARegione"@it ;
+    rdfs:comment "Ontology entity: Limitato ARegione."@en,
+        "Entità dell'ontologia: Limitato ARegione."@it ;
+    rdfs:domain ns1:OffertaCommerciale ;
+    rdfs:range ns1:RegioneGeografica .
+
+ns1:PEGI_7 a ns1:ElementoDiClassificazione,
+        ns1:RatingPEGI,
+        owl:NamedIndividual ;
+    rdfs:label "PEGI 7"@en,
+        "PEGI 7"@it ;
+    rdfs:comment "Ontology entity: PEGI 7."@en,
+        "Entità dell'ontologia: PEGI 7."@it .
+
+ns1:Steam a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:Store,
+        owl:NamedIndividual ;
+    rdfs:label "Steam"@en,
+        "Steam"@it ;
+    ns1:haSedeIn ns1:USA ;
+    ns1:urlStore "https://store.steampowered.com/"^^xsd:anyURI ;
+    rdfs:comment "Ontology entity: Steam."@en,
+        "Entità dell'ontologia: Steam."@it .
+
+ns2:MojangStudios a ns1:Agente,
+        ns1:Organizzazione,
+        ns1:PersonaFisica,
+        ns1:Sviluppatore,
+        owl:NamedIndividual ;
+    rdfs:label "Mojang Studios"@en,
+        "Mojang Studios"@it ;
+    ns1:haSedeIn ns2:Svezia ;
+    rdfs:comment "Ontology entity: Mojang Studios."@en,
+        "Entità dell'ontologia: Mojang Studios."@it .
+
+ns1:Console a owl:Class ;
+    rdfs:label "Console"@en,
+        "Console"@it ;
+    rdfs:comment "Ontology entity: Console."@en,
+        "Entità dell'ontologia: Console."@it ;
+    rdfs:subClassOf ns1:Piattaforma .
+
+ns1:PS5 a ns1:Console,
+        ns1:ConsoleFissa,
+        ns1:Piattaforma,
+        owl:NamedIndividual ;
+    rdfs:label "PS5"@en,
+        "PS5"@it ;
+    ns1:codiceIdentificativo "PS5_2020" ;
+    rdfs:comment "Ontology entity: PS5."@en,
+        "Entità dell'ontologia: PS5."@it .
+
+ns1:PcWindows a ns1:PC,
+        ns1:Piattaforma,
+        owl:NamedIndividual ;
+    rdfs:label "Pc Windows"@en,
+        "Pc Windows"@it ;
+    ns1:codiceIdentificativo "Pc_win" ;
+    rdfs:comment "Ontology entity: Pc Windows."@en,
+        "Entità dell'ontologia: Pc Windows."@it .
+
+ns1:Xbox a ns1:Console,
+        ns1:ConsoleFissa,
+        ns1:Piattaforma,
+        owl:NamedIndividual ;
+    rdfs:label "Xbox"@en,
+        "Xbox"@it ;
+    ns1:codiceIdentificativo "xbox_series_x" ;
+    rdfs:comment "Ontology entity: Xbox."@en,
+        "Entità dell'ontologia: Xbox."@it .
+
+ns1:Licenza a owl:Class ;
+    rdfs:label "License"@en,
+        "Licenza"@it ;
+    rdfs:comment "Ontology entity: Licenza."@en,
+        "Entità dell'ontologia: Licenza."@it ;
+    rdfs:subClassOf ns1:ContestoCommerciale .
+
+ns1:Publisher a owl:Class ;
+    rdfs:label "Publisher"@en,
+        "Publisher"@it ;
+    rdfs:comment "Ontology entity: Publisher."@en,
+        "Entità dell'ontologia: Publisher."@it ;
+    rdfs:subClassOf ns1:Organizzazione .
+
+ns1:Europa a ns1:ContestoCommerciale,
+        ns1:RegioneGeografica,
+        owl:NamedIndividual ;
+    rdfs:label "Europa"@en,
+        "Europa"@it ;
+    rdfs:comment "Ontology entity: Europa."@en,
+        "Entità dell'ontologia: Europa."@it .
+
+ns1:RatingPEGI a owl:Class ;
+    rdfs:label "PEGI rating"@en,
+        "Rating PEGI"@it ;
+    rdfs:comment "Ontology entity: Rating PEGI."@en,
+        "Entità dell'ontologia: Rating PEGI."@it ;
+    rdfs:subClassOf ns1:ElementoDiClassificazione ;
+    owl:equivalentClass [ a owl:Class ;
+            rdfs:label "N7b063fc7ddf14d818c33e4f2388570eab24"@en,
+                "N7b063fc7ddf14d818c33e4f2388570eab24"@it ;
+            rdfs:comment "Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab24."@en,
+                "Entità dell'ontologia: N7b063fc7ddf14d818c33e4f2388570eab24."@it ;
+            owl:oneOf ( ns1:PEGI_12 ns1:PEGI_16 ns1:PEGI_18 ns1:PEGI_3 ns1:PEGI_7 ) ] .
+
+ns1:Store a owl:Class ;
+    rdfs:label "Store"@en,
+        "Store"@it ;
+    rdfs:comment "Ontology entity: Store."@en,
+        "Entità dell'ontologia: Store."@it ;
+    rdfs:subClassOf ns1:Organizzazione .
+
+ns1:PersonaFisica a owl:Class ;
+    rdfs:label "Physical Person"@en,
+        "Persona Fisica"@it ;
+    rdfs:comment "Ontology entity: Persona Fisica."@en,
+        "Entità dell'ontologia: Persona Fisica."@it ;
+    rdfs:subClassOf ns1:Agente .
+
+ns1:Sviluppatore a owl:Class ;
+    rdfs:label "Developer"@en,
+        "Sviluppatore"@it ;
+    rdfs:comment "Ontology entity: Sviluppatore."@en,
+        "Entità dell'ontologia: Sviluppatore."@it ;
+    rdfs:subClassOf ns1:PersonaFisica .
+
+ns1:Piattaforma a owl:Class ;
+    rdfs:label "Platform"@en,
+        "Piattaforma"@it ;
+    rdfs:comment "Ontology entity: Piattaforma."@en,
+        "Entità dell'ontologia: Piattaforma."@it .
+
+ns2:GiocoConClassificazione a owl:Class ;
+    rdfs:label "Ranked Game"@en,
+        "Gioco Con Classificazione"@it ;
+    rdfs:comment "Ontology entity: Gioco Con Classificazione."@en,
+        "Entità dell'ontologia: Gioco Con Classificazione."@it ;
+    rdfs:subClassOf ns1:Videogioco ;
+    owl:equivalentClass [ a owl:Class ;
+            rdfs:label "N7b063fc7ddf14d818c33e4f2388570eab12"@en,
+                "N7b063fc7ddf14d818c33e4f2388570eab12"@it ;
+            rdfs:comment "Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab12."@en,
+                "Entità dell'ontologia: N7b063fc7ddf14d818c33e4f2388570eab12."@it ;
+            owl:intersectionOf ( ns1:Videogioco [ a owl:Restriction ;
+                        owl:onProperty ns1:haRating ;
+                        owl:someValuesFrom ns1:RatingPEGI ] ) ],
+        ns1:Videogioco .
+
+ns1:ElementoDiClassificazione a owl:Class ;
+    rdfs:label "Classification Element"@en,
+        "Elemento Di Classificazione"@it ;
+    rdfs:comment "Ontology entity: Elemento Di Classificazione."@en,
+        "Entità dell'ontologia: Elemento Di Classificazione."@it .
+
+ns1:OffertaCommerciale a owl:Class ;
+    rdfs:label "Commercial Offer"@en,
+        "Offerta Commerciale"@it ;
+    rdfs:comment "Ontology entity: Offerta Commerciale."@en,
+        "Entità dell'ontologia: Offerta Commerciale."@it ;
+    rdfs:subClassOf ns1:ContestoCommerciale .
+
+ns1:RegioneGeografica a owl:Class ;
+    rdfs:label "Geographic Region"@en,
+        "Regione Geografica"@it ;
+    rdfs:comment "Ontology entity: Regione Geografica."@en,
+        "Entità dell'ontologia: Regione Geografica."@it ;
+    rdfs:subClassOf ns1:ContestoCommerciale ;
+    owl:equivalentClass <http://dbpedia.org/ontology/Region> .
+
+ns1:Agente a owl:Class ;
+    rdfs:label "Agent"@en,
+        "Agente"@it ;
+    rdfs:comment "Ontology entity: Agente."@en,
+        "Entità dell'ontologia: Agente."@it .
+
+ns1:Organizzazione a owl:Class ;
+    rdfs:label "Organization"@en,
+        "Organizzazione"@it ;
+    rdfs:comment "Ontology entity: Organizzazione."@en,
+        "Entità dell'ontologia: Organizzazione."@it ;
+    rdfs:subClassOf ns1:Agente .
+
+ns1:ContestoCommerciale a owl:Class ;
+    rdfs:label "Commercial context"@en,
+        "Contesto Commerciale"@it ;
+    rdfs:comment "Ontology entity: Contesto Commerciale."@en,
+        "Entità dell'ontologia: Contesto Commerciale."@it .
+
+ns1:Videogioco a owl:Class ;
+    rdfs:label "Video game"@en,
+        "Videogioco"@it ;
+    rdfs:comment "Ontology entity: Videogioco."@en,
+        "Entità dell'ontologia: Videogioco."@it ;
+    rdfs:subClassOf ns2:GiocoConClassificazione ;
+    owl:equivalentClass <http://schema.org/VideoGame> .
+
