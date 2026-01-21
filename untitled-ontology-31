@@ -1,0 +1,1575 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-31#"
+     xml:base="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-31"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:videogames1="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#"
+     xmlns:untitled-ontology-4="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-31">
+        <terms:creator xml:lang="it">Daniele Calisti</terms:creator>
+        <terms:creator xml:lang="it">Giorgia Canova</terms:creator>
+        <terms:description xml:lang="en">Domain ontology to represent video games, stores, commercial offers, licenses, hardware platforms and regional distribution constraints.</terms:description>
+        <terms:description xml:lang="it">Ontologia di dominio per rappresentare videogiochi, store, offerte commerciali, licenze, piattaforme hardware e vincoli territoriali di distribuzione.</terms:description>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-01-18</terms:issued>
+        <terms:title xml:lang="it">Ontologia per la distribuzione digitale e fisica dei videogiochi</terms:title>
+        <terms:title xml:lang="en">Ontology for digital and physical video game distribution</terms:title>
+        <vann:preferredNamespacePrefix>vg</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-23#</vann:preferredNamespaceUri>
+        <rdfs:label xml:lang="it">Ontologia per la Distribuzione dei Videogiochi</rdfs:label>
+        <rdfs:label xml:lang="en">Video Game Distribution Ontology</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#disponibileIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#disponibileIn">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#haDisponibili"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuitoDa"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haSedeIn"/>
+        </owl:propertyChainAxiom>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haOfferta"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#limitatoARegione"/>
+        </owl:propertyChainAxiom>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Disponibile In.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Disponibile In.</rdfs:comment>
+        <rdfs:label xml:lang="en">Available In</rdfs:label>
+        <rdfs:label xml:lang="it">Disponibile In</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#haDisponibili -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#haDisponibili">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ha Disponibili.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ha Disponibili.</rdfs:comment>
+        <rdfs:label xml:lang="it">Ha Disponibili</rdfs:label>
+        <rdfs:label xml:lang="en">Has Available</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#classificaGioco -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#classificaGioco">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haRating"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Classifica Gioco.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Classifica Gioco.</rdfs:comment>
+        <rdfs:label xml:lang="it">Classifica Gioco</rdfs:label>
+        <rdfs:label xml:lang="en">Game Ranking</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#contieneOfferte -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#contieneOfferte">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#limitatoARegione"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Contiene Offerte.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Contiene Offerte.</rdfs:comment>
+        <rdfs:label xml:lang="en">Contains Offers</rdfs:label>
+        <rdfs:label xml:lang="it">Contiene Offerte</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#disponibileSu -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#disponibileSu">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ospita"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Disponibile Su.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Disponibile Su.</rdfs:comment>
+        <rdfs:label xml:lang="en">Available On</rdfs:label>
+        <rdfs:label xml:lang="it">Disponibile Su</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuisce -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuisce">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuitoDa"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Distribuisce.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Distribuisce.</rdfs:comment>
+        <rdfs:label xml:lang="it">Distribuisce</rdfs:label>
+        <rdfs:label xml:lang="en">Distributes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuitoDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuitoDa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Distribuito Da.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Distribuito Da.</rdfs:comment>
+        <rdfs:label xml:lang="it">Distribuito Da</rdfs:label>
+        <rdfs:label xml:lang="en">Distributed By</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haOfferta -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haOfferta">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#offertaDi"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ha Offerta.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ha Offerta.</rdfs:comment>
+        <rdfs:label xml:lang="it">Ha Offerta</rdfs:label>
+        <rdfs:label xml:lang="en">Has Offer</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haRating -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haRating">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ha Rating.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ha Rating.</rdfs:comment>
+        <rdfs:label xml:lang="it">Ha Rating</rdfs:label>
+        <rdfs:label xml:lang="en">It has Rating</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haSedeIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haSedeIn">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ospitaOrganizzazione"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ha Sede In.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ha Sede In.</rdfs:comment>
+        <rdfs:label xml:lang="it">Ha Sede In</rdfs:label>
+        <rdfs:label xml:lang="en">It is based in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haSviluppato -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haSviluppato">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#sviluppatoDa"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ha Sviluppato.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ha Sviluppato.</rdfs:comment>
+        <rdfs:label xml:lang="it">Ha Sviluppato</rdfs:label>
+        <rdfs:label xml:lang="en">He Developed</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#limitatoARegione -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#limitatoARegione">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Limitato ARegione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Limitato ARegione.</rdfs:comment>
+        <rdfs:label xml:lang="it">Limitato ARegione</rdfs:label>
+        <rdfs:label xml:lang="en">Limited to Region</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#offertaDi -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#offertaDi">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Di.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Di.</rdfs:comment>
+        <rdfs:label xml:lang="en">Offer By</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Di</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ospita -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ospita">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ospita.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ospita.</rdfs:comment>
+        <rdfs:label xml:lang="en">Host</rdfs:label>
+        <rdfs:label xml:lang="it">Ospita</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ospitaOrganizzazione -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ospitaOrganizzazione">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Ospita Organizzazione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Ospita Organizzazione.</rdfs:comment>
+        <rdfs:label xml:lang="en">Hosts Organization</rdfs:label>
+        <rdfs:label xml:lang="it">Ospita Organizzazione</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#pubblica -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#pubblica">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#pubblicatoDa"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Pubblica.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Pubblica.</rdfs:comment>
+        <rdfs:label xml:lang="it">Pubblica</rdfs:label>
+        <rdfs:label xml:lang="en">Publish</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#pubblicatoDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#pubblicatoDa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Pubblicato Da.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Pubblicato Da.</rdfs:comment>
+        <rdfs:label xml:lang="it">Pubblicato Da</rdfs:label>
+        <rdfs:label xml:lang="en">Published By</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#richiedeLicenza -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#richiedeLicenza">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Richiede Licenza.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Richiede Licenza.</rdfs:comment>
+        <rdfs:label xml:lang="en">Requires License</rdfs:label>
+        <rdfs:label xml:lang="it">Richiede Licenza</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#sviluppatoDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#sviluppatoDa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Sviluppato Da.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Sviluppato Da.</rdfs:comment>
+        <rdfs:label xml:lang="en">Developed By</rdfs:label>
+        <rdfs:label xml:lang="it">Sviluppato Da</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#codiceIdentificativo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#codiceIdentificativo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Codice Identificativo.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Codice Identificativo.</rdfs:comment>
+        <rdfs:label xml:lang="it">Codice Identificativo</rdfs:label>
+        <rdfs:label xml:lang="en">Identification Code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#dataPubblicazione -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#dataPubblicazione">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Data Pubblicazione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Data Pubblicazione.</rdfs:comment>
+        <rdfs:label xml:lang="it">Data Pubblicazione</rdfs:label>
+        <rdfs:label xml:lang="en">Publication Date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#prezzo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#prezzo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Prezzo.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Prezzo.</rdfs:comment>
+        <rdfs:label xml:lang="it">Prezzo</rdfs:label>
+        <rdfs:label xml:lang="en">Price</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#urlStore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#urlStore">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Url Store.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Url Store.</rdfs:comment>
+        <rdfs:label xml:lang="en">Url Store</rdfs:label>
+        <rdfs:label xml:lang="it">Url Store</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://dbpedia.org/ontology/Region -->
+
+    <owl:Class rdf:about="http://dbpedia.org/ontology/Region">
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/VideoGame -->
+
+    <owl:Class rdf:about="http://schema.org/VideoGame">
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione">
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConAbbonamento -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConAbbonamento">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haOfferta"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Abbonamento"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://schema.org/VideoGame"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Gioco Con Abbonamento.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Gioco Con Abbonamento.</rdfs:comment>
+        <rdfs:label xml:lang="it">Gioco Con Abbonamento</rdfs:label>
+        <rdfs:label xml:lang="en">Subscription Game</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#haRating"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Gioco Con Classificazione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Gioco Con Classificazione.</rdfs:comment>
+        <rdfs:label xml:lang="it">Gioco Con Classificazione</rdfs:label>
+        <rdfs:label xml:lang="en">Ranked Game</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoMultiPiattaforma -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoMultiPiattaforma">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#disponibileSu"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Gioco Multi Piattaforma.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Gioco Multi Piattaforma.</rdfs:comment>
+        <rdfs:label xml:lang="it">Gioco Multi Piattaforma</rdfs:label>
+        <rdfs:label xml:lang="en">Multi Platform Game</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#StoreGrande -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#StoreGrande">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#distribuisce"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Store Grande.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Store Grande.</rdfs:comment>
+        <rdfs:label xml:lang="it">Store Grande</rdfs:label>
+        <rdfs:label xml:lang="en">Store Large</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Abbonamento -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Abbonamento">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Abbonamento.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Abbonamento.</rdfs:comment>
+        <rdfs:label xml:lang="it">Abbonamento</rdfs:label>
+        <rdfs:label xml:lang="en">Subscription</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente">
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Agente.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Agente.</rdfs:comment>
+        <rdfs:label xml:lang="en">Agent</rdfs:label>
+        <rdfs:label xml:lang="it">Agente</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Console -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Console">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Console.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Console.</rdfs:comment>
+        <rdfs:label xml:lang="en">Console</rdfs:label>
+        <rdfs:label xml:lang="it">Console</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ConsoleFissa -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ConsoleFissa">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Console"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Console Fissa.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Console Fissa.</rdfs:comment>
+        <rdfs:label xml:lang="it">Console Fissa</rdfs:label>
+        <rdfs:label xml:lang="en">Fixed Console</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ConsolePortatile -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ConsolePortatile">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Console"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Console Portatile.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Console Portatile.</rdfs:comment>
+        <rdfs:label xml:lang="it">Console Portatile</rdfs:label>
+        <rdfs:label xml:lang="en">Portable Console</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale">
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Contesto Commerciale.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Contesto Commerciale.</rdfs:comment>
+        <rdfs:label xml:lang="en">Commercial context</rdfs:label>
+        <rdfs:label xml:lang="it">Contesto Commerciale</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Designer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Designer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Designer.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Designer.</rdfs:comment>
+        <rdfs:label xml:lang="en">Designer</rdfs:label>
+        <rdfs:label xml:lang="it">Designer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione">
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Elemento Di Classificazione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Elemento Di Classificazione.</rdfs:comment>
+        <rdfs:label xml:lang="en">Classification Element</rdfs:label>
+        <rdfs:label xml:lang="it">Elemento Di Classificazione</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EspansioneDLC -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EspansioneDLC">
+        <rdfs:subClassOf rdf:resource="http://schema.org/VideoGame"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Espansione DLC.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Espansione DLC.</rdfs:comment>
+        <rdfs:label xml:lang="en">DLC expansion</rdfs:label>
+        <rdfs:label xml:lang="it">Espansione DLC</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EventoPromozionale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EventoPromozionale">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Evento Promozionale.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Evento Promozionale.</rdfs:comment>
+        <rdfs:label xml:lang="it">Evento Promozionale</rdfs:label>
+        <rdfs:label xml:lang="en">Promotional event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Licenza.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Licenza.</rdfs:comment>
+        <rdfs:label xml:lang="en">License</rdfs:label>
+        <rdfs:label xml:lang="it">Licenza</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#LicenzaPermanente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#LicenzaPermanente">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Licenza Permanente.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Licenza Permanente.</rdfs:comment>
+        <rdfs:label xml:lang="it">Licenza Permanente</rdfs:label>
+        <rdfs:label xml:lang="en">Permanent License</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Commerciale.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Commerciale.</rdfs:comment>
+        <rdfs:label xml:lang="en">Commercial Offer</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Commerciale</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Organizzazione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Organizzazione.</rdfs:comment>
+        <rdfs:label xml:lang="en">Organization</rdfs:label>
+        <rdfs:label xml:lang="it">Organizzazione</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PC -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PC">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PC.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PC.</rdfs:comment>
+        <rdfs:label xml:lang="en">PC</rdfs:label>
+        <rdfs:label xml:lang="it">PC</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Persona Fisica.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Persona Fisica.</rdfs:comment>
+        <rdfs:label xml:lang="it">Persona Fisica</rdfs:label>
+        <rdfs:label xml:lang="en">Physical Person</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma">
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Piattaforma.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Piattaforma.</rdfs:comment>
+        <rdfs:label xml:lang="it">Piattaforma</rdfs:label>
+        <rdfs:label xml:lang="en">Platform</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Publisher.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Publisher.</rdfs:comment>
+        <rdfs:label xml:lang="en">Publisher</rdfs:label>
+        <rdfs:label xml:lang="it">Publisher</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingESRB -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingESRB">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Rating ESRB.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Rating ESRB.</rdfs:comment>
+        <rdfs:label xml:lang="en">ESRB rating</rdfs:label>
+        <rdfs:label xml:lang="it">Rating ESRB</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_12"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_16"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_18"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_3"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_7"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Rating PEGI.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Rating PEGI.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI rating</rdfs:label>
+        <rdfs:label xml:lang="it">Rating PEGI</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingUSK -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingUSK">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Rating USK.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Rating USK.</rdfs:comment>
+        <rdfs:label xml:lang="it">Rating USK</rdfs:label>
+        <rdfs:label xml:lang="en">USK Rating</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Regione Geografica.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Regione Geografica.</rdfs:comment>
+        <rdfs:label xml:lang="en">Geographic Region</rdfs:label>
+        <rdfs:label xml:lang="it">Regione Geografica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Store.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Store.</rdfs:comment>
+        <rdfs:label xml:lang="en">Store</rdfs:label>
+        <rdfs:label xml:lang="it">Store</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Sviluppatore.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Sviluppatore.</rdfs:comment>
+        <rdfs:label xml:lang="en">Developer</rdfs:label>
+        <rdfs:label xml:lang="it">Sviluppatore</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Videogioco.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Videogioco.</rdfs:comment>
+        <rdfs:label xml:lang="en">Video game</rdfs:label>
+        <rdfs:label xml:lang="it">Videogioco</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#VideogiocoDigitale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#VideogiocoDigitale">
+        <rdfs:subClassOf rdf:resource="http://schema.org/VideoGame"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Videogioco Digitale.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Videogioco Digitale.</rdfs:comment>
+        <rdfs:label xml:lang="en">Digital Video Game</rdfs:label>
+        <rdfs:label xml:lang="it">Videogioco Digitale</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#VideogiocoFisico -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#VideogiocoFisico">
+        <rdfs:subClassOf rdf:resource="http://schema.org/VideoGame"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Videogioco Fisico.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Videogioco Fisico.</rdfs:comment>
+        <rdfs:label xml:lang="en">Physics Video Game</rdfs:label>
+        <rdfs:label xml:lang="it">Videogioco Fisico</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#CDProjektRed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#CDProjektRed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Polonia"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: CDProjekt Red.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: CDProjekt Red.</rdfs:comment>
+        <rdfs:label xml:lang="en">CDProjekt Red</rdfs:label>
+        <rdfs:label xml:lang="it">CDProjekt Red</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#CDProjektRedDev -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#CDProjektRedDev">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: CDProjekt Red Dev.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: CDProjekt Red Dev.</rdfs:comment>
+        <rdfs:label xml:lang="en">CDProjekt Red Dev</rdfs:label>
+        <rdfs:label xml:lang="it">CDProjekt Red Dev</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#California -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#California">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: California.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: California.</rdfs:comment>
+        <rdfs:label xml:lang="en">California</rdfs:label>
+        <rdfs:label xml:lang="it">California</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#EASport -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#EASport">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: EASport.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: EASport.</rdfs:comment>
+        <rdfs:label xml:lang="en">EASport</rdfs:label>
+        <rdfs:label xml:lang="it">EASport</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#ElectronicArts -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#ElectronicArts">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#California"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Electronic Arts.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Electronic Arts.</rdfs:comment>
+        <rdfs:label xml:lang="en">Electronic Arts</rdfs:label>
+        <rdfs:label xml:lang="it">Electronic Arts</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#FIFA25 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#FIFA25">
+        <rdf:type rdf:resource="http://schema.org/VideoGame"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PS5"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PcWindows"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox"/>
+        <untitled-ontology-4:distribuitoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PlayStationStore"/>
+        <untitled-ontology-4:distribuitoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Steam"/>
+        <untitled-ontology-4:haRating rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_3"/>
+        <untitled-ontology-4:pubblicatoDa rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#ElectronicArts"/>
+        <untitled-ontology-4:sviluppatoDa rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#EASport"/>
+        <untitled-ontology-4:dataPubblicazione>2024-09-29</untitled-ontology-4:dataPubblicazione>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: FIFA25.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: FIFA25.</rdfs:comment>
+        <rdfs:label xml:lang="en">FIFA25</rdfs:label>
+        <rdfs:label xml:lang="it">FIFA25</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Microsoft -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Microsoft">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Washington"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Microsoft.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Microsoft.</rdfs:comment>
+        <rdfs:label xml:lang="en">Microsoft</rdfs:label>
+        <rdfs:label xml:lang="it">Microsoft</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#MicrosoftStore -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#MicrosoftStore">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Washington"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Microsoft Store.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Microsoft Store.</rdfs:comment>
+        <rdfs:label xml:lang="en">Microsoft Store</rdfs:label>
+        <rdfs:label xml:lang="it">Microsoft Store</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Minecraft -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Minecraft">
+        <rdf:type rdf:resource="http://schema.org/VideoGame"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <videogames1:disponibileIn rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PS5"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PcWindows"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox"/>
+        <untitled-ontology-4:distribuitoDa rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#MicrosoftStore"/>
+        <untitled-ontology-4:haRating rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_7"/>
+        <untitled-ontology-4:dataPubblicazione>22-11-18</untitled-ontology-4:dataPubblicazione>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Minecraft.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Minecraft.</rdfs:comment>
+        <rdfs:label xml:lang="en">Minecraft</rdfs:label>
+        <rdfs:label xml:lang="it">Minecraft</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#MojangStudios -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#MojangStudios">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Svezia"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Mojang Studios.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Mojang Studios.</rdfs:comment>
+        <rdfs:label xml:lang="en">Mojang Studios</rdfs:label>
+        <rdfs:label xml:lang="it">Mojang Studios</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaFifaStandard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaFifaStandard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <untitled-ontology-4:limitatoARegione rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa"/>
+        <untitled-ontology-4:offertaDi rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#FIFA25"/>
+        <untitled-ontology-4:prezzo rdf:datatype="http://www.w3.org/2001/XMLSchema#float">69.99</untitled-ontology-4:prezzo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Fifa Standard.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Fifa Standard.</rdfs:comment>
+        <rdfs:label xml:lang="en">Offerta Fifa Standard</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Fifa Standard</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaMinecraftBedRock -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaMinecraftBedRock">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <untitled-ontology-4:limitatoARegione rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#NordAmerica"/>
+        <untitled-ontology-4:offertaDi rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Minecraft"/>
+        <untitled-ontology-4:prezzo rdf:datatype="http://www.w3.org/2001/XMLSchema#float">29.99</untitled-ontology-4:prezzo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Minecraft Bed Rock.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Minecraft Bed Rock.</rdfs:comment>
+        <rdfs:label xml:lang="en">Offerta Minecraft Bed Rock</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Minecraft Bed Rock</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaMinecraftJava -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaMinecraftJava">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <untitled-ontology-4:limitatoARegione rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa"/>
+        <untitled-ontology-4:offertaDi rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Minecraft"/>
+        <untitled-ontology-4:prezzo rdf:datatype="http://www.w3.org/2001/XMLSchema#float">26.95</untitled-ontology-4:prezzo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Minecraft Java.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Minecraft Java.</rdfs:comment>
+        <rdfs:label xml:lang="en">Offerta Minecraft Java</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Minecraft Java</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaWitcher3GOTY -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#OffertaWitcher3GOTY">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <untitled-ontology-4:limitatoARegione rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa"/>
+        <untitled-ontology-4:offertaDi rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#TheWitcher3"/>
+        <untitled-ontology-4:prezzo rdf:datatype="http://www.w3.org/2001/XMLSchema#float">49.99</untitled-ontology-4:prezzo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Witcher3GOTY.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Witcher3GOTY.</rdfs:comment>
+        <rdfs:label xml:lang="en">Offerta Witcher3GOTY</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Witcher3GOTY</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Polonia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Polonia">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Polonia.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Polonia.</rdfs:comment>
+        <rdfs:label xml:lang="en">Polonia</rdfs:label>
+        <rdfs:label xml:lang="it">Polonia</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Svezia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Svezia">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Svezia.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Svezia.</rdfs:comment>
+        <rdfs:label xml:lang="en">Svezia</rdfs:label>
+        <rdfs:label xml:lang="it">Svezia</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#TheWitcher3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#TheWitcher3">
+        <rdf:type rdf:resource="http://schema.org/VideoGame"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#VideogiocoDigitale"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PS5"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PcWindows"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox"/>
+        <untitled-ontology-4:distribuitoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Steam"/>
+        <untitled-ontology-4:haRating rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI18"/>
+        <untitled-ontology-4:pubblicatoDa rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#CDProjektRed"/>
+        <untitled-ontology-4:sviluppatoDa rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#CDProjektRedDev"/>
+        <untitled-ontology-4:dataPubblicazione>2015-05-19</untitled-ontology-4:dataPubblicazione>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: The Witcher3.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: The Witcher3.</rdfs:comment>
+        <rdfs:label xml:lang="en">The Witcher3</rdfs:label>
+        <rdfs:label xml:lang="it">The Witcher3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Washington -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#Washington">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Washington.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Washington.</rdfs:comment>
+        <rdfs:label xml:lang="en">Washington</rdfs:label>
+        <rdfs:label xml:lang="it">Washington</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#BandaiNamco -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#BandaiNamco">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Publisher"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Giappone"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Bandai Namco.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Bandai Namco.</rdfs:comment>
+        <rdfs:label xml:lang="en">Bandai Namco</rdfs:label>
+        <rdfs:label xml:lang="it">Bandai Namco</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EldenRing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EldenRing">
+        <rdf:type rdf:resource="http://schema.org/VideoGame"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/OneDrive/Desktop/UNITOMAGISTRALE/ModSem/ontologies/2026/0/videogames1#GiocoConClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Videogioco"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#VideogiocoDigitale"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PS5"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PcWindows"/>
+        <untitled-ontology-4:disponibileSu rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox"/>
+        <untitled-ontology-4:distribuitoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PlayStationStore"/>
+        <untitled-ontology-4:distribuitoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Steam"/>
+        <untitled-ontology-4:haOfferta rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaEldenRingStandard"/>
+        <untitled-ontology-4:haRating rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_16"/>
+        <untitled-ontology-4:pubblicatoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#BandaiNamco"/>
+        <untitled-ontology-4:sviluppatoDa rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#HidetakaMiyazaki"/>
+        <untitled-ontology-4:dataPubblicazione>2022-02-25</untitled-ontology-4:dataPubblicazione>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Elden Ring.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Elden Ring.</rdfs:comment>
+        <rdfs:label xml:lang="en">Elden Ring</rdfs:label>
+        <rdfs:label xml:lang="it">Elden Ring</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Europa.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Europa.</rdfs:comment>
+        <rdfs:label xml:lang="en">Europa</rdfs:label>
+        <rdfs:label xml:lang="it">Europa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#FromSoftwareTeam -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#FromSoftwareTeam">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: From Software Team.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: From Software Team.</rdfs:comment>
+        <rdfs:label xml:lang="en">From Software Team</rdfs:label>
+        <rdfs:label xml:lang="it">From Software Team</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Giappone -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Giappone">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Giappone.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Giappone.</rdfs:comment>
+        <rdfs:label xml:lang="en">Giappone</rdfs:label>
+        <rdfs:label xml:lang="it">Giappone</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#HidetakaMiyazaki -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#HidetakaMiyazaki">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PersonaFisica"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Sviluppatore"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Hidetaka Miyazaki.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Hidetaka Miyazaki.</rdfs:comment>
+        <rdfs:label xml:lang="en">Hidetaka Miyazaki</rdfs:label>
+        <rdfs:label xml:lang="it">Hidetaka Miyazaki</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#LicenzaPermanenteSteam -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#LicenzaPermanenteSteam">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#LicenzaPermanente"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Licenza Permanente Steam.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Licenza Permanente Steam.</rdfs:comment>
+        <rdfs:label xml:lang="en">Licenza Permanente Steam</rdfs:label>
+        <rdfs:label xml:lang="it">Licenza Permanente Steam</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#NordAmerica -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#NordAmerica">
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Nord America.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Nord America.</rdfs:comment>
+        <rdfs:label xml:lang="en">Nord America</rdfs:label>
+        <rdfs:label xml:lang="it">Nord America</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaEldenRingStandard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaEldenRingStandard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#OffertaCommerciale"/>
+        <untitled-ontology-4:limitatoARegione rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Europa"/>
+        <untitled-ontology-4:limitatoARegione rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#NordAmerica"/>
+        <untitled-ontology-4:offertaDi rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EldenRing"/>
+        <untitled-ontology-4:richiedeLicenza rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#EldenRing"/>
+        <untitled-ontology-4:richiedeLicenza rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#LicenzaPermanenteSteam"/>
+        <untitled-ontology-4:prezzo rdf:datatype="http://www.w3.org/2001/XMLSchema#float">59.99</untitled-ontology-4:prezzo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Offerta Elden Ring Standard.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Offerta Elden Ring Standard.</rdfs:comment>
+        <rdfs:label xml:lang="en">Offerta Elden Ring Standard</rdfs:label>
+        <rdfs:label xml:lang="it">Offerta Elden Ring Standard</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI18 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI18">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PEGI18.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PEGI18.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI18</rdfs:label>
+        <rdfs:label xml:lang="it">PEGI18</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_12 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_12">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PEGI 12.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PEGI 12.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI 12</rdfs:label>
+        <rdfs:label xml:lang="it">PEGI 12</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_16 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_16">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PEGI 16.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PEGI 16.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI 16</rdfs:label>
+        <rdfs:label xml:lang="it">PEGI 16</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_18 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_18">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PEGI 18.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PEGI 18.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI 18</rdfs:label>
+        <rdfs:label xml:lang="it">PEGI 18</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PEGI 3.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PEGI 3.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI 3</rdfs:label>
+        <rdfs:label xml:lang="it">PEGI 3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PEGI_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ElementoDiClassificazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RatingPEGI"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PEGI 7.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PEGI 7.</rdfs:comment>
+        <rdfs:label xml:lang="en">PEGI 7</rdfs:label>
+        <rdfs:label xml:lang="it">PEGI 7</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PS5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PS5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Console"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ConsoleFissa"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox"/>
+        <untitled-ontology-4:codiceIdentificativo>PS5_2020</untitled-ontology-4:codiceIdentificativo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: PS5.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: PS5.</rdfs:comment>
+        <rdfs:label xml:lang="en">PS5</rdfs:label>
+        <rdfs:label xml:lang="it">PS5</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PcWindows -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PcWindows">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PC"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <untitled-ontology-4:codiceIdentificativo>Pc_win</untitled-ontology-4:codiceIdentificativo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Pc Windows.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Pc Windows.</rdfs:comment>
+        <rdfs:label xml:lang="en">Pc Windows</rdfs:label>
+        <rdfs:label xml:lang="it">Pc Windows</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PlayStationStore -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#PlayStationStore">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store"/>
+        <untitled-ontology-4:codiceIdentificativo>PS5_2020</untitled-ontology-4:codiceIdentificativo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Play Station Store.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Play Station Store.</rdfs:comment>
+        <rdfs:label xml:lang="en">Play Station Store</rdfs:label>
+        <rdfs:label xml:lang="it">Play Station Store</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Steam -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Steam">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Agente"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Organizzazione"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Store"/>
+        <untitled-ontology-4:haSedeIn rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#USA"/>
+        <untitled-ontology-4:urlStore rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://store.steampowered.com/</untitled-ontology-4:urlStore>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Steam.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Steam.</rdfs:comment>
+        <rdfs:label xml:lang="en">Steam</rdfs:label>
+        <rdfs:label xml:lang="it">Steam</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#USA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#USA">
+        <rdf:type rdf:resource="http://dbpedia.org/ontology/Region"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#RegioneGeografica"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: USA.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: USA.</rdfs:comment>
+        <rdfs:label xml:lang="en">USA</rdfs:label>
+        <rdfs:label xml:lang="it">USA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Xbox">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Console"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ConsoleFissa"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Piattaforma"/>
+        <untitled-ontology-4:codiceIdentificativo>xbox_series_x</untitled-ontology-4:codiceIdentificativo>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Xbox.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Xbox.</rdfs:comment>
+        <rdfs:label xml:lang="en">Xbox</rdfs:label>
+        <rdfs:label xml:lang="it">Xbox</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#XboxGamePass -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#XboxGamePass">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Abbonamento"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#ContestoCommerciale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-4#Licenza"/>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: Xbox Game Pass.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: Xbox Game Pass.</rdfs:comment>
+        <rdfs:label xml:lang="en">Xbox Game Pass</rdfs:label>
+        <rdfs:label xml:lang="it">Xbox Game Pass</rdfs:label>
+    </owl:NamedIndividual>
+    <rdf:Description>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: N7b063fc7ddf14d818c33e4f2388570eab24.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab24.</rdfs:comment>
+        <rdfs:label xml:lang="en">N7b063fc7ddf14d818c33e4f2388570eab24</rdfs:label>
+        <rdfs:label xml:lang="it">N7b063fc7ddf14d818c33e4f2388570eab24</rdfs:label>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: N7b063fc7ddf14d818c33e4f2388570eab16.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab16.</rdfs:comment>
+        <rdfs:label xml:lang="en">N7b063fc7ddf14d818c33e4f2388570eab16</rdfs:label>
+        <rdfs:label xml:lang="it">N7b063fc7ddf14d818c33e4f2388570eab16</rdfs:label>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: N7b063fc7ddf14d818c33e4f2388570eab5.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab5.</rdfs:comment>
+        <rdfs:label xml:lang="en">N7b063fc7ddf14d818c33e4f2388570eab5</rdfs:label>
+        <rdfs:label xml:lang="it">N7b063fc7ddf14d818c33e4f2388570eab5</rdfs:label>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: N7b063fc7ddf14d818c33e4f2388570eab12.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab12.</rdfs:comment>
+        <rdfs:label xml:lang="en">N7b063fc7ddf14d818c33e4f2388570eab12</rdfs:label>
+        <rdfs:label xml:lang="it">N7b063fc7ddf14d818c33e4f2388570eab12</rdfs:label>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: N7b063fc7ddf14d818c33e4f2388570eab20.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab20.</rdfs:comment>
+        <rdfs:label xml:lang="en">N7b063fc7ddf14d818c33e4f2388570eab20</rdfs:label>
+        <rdfs:label xml:lang="it">N7b063fc7ddf14d818c33e4f2388570eab20</rdfs:label>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:comment xml:lang="it">Entità dell&apos;ontologia: N7b063fc7ddf14d818c33e4f2388570eab7.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology entity: N7b063fc7ddf14d818c33e4f2388570eab7.</rdfs:comment>
+        <rdfs:label xml:lang="en">N7b063fc7ddf14d818c33e4f2388570eab7</rdfs:label>
+        <rdfs:label xml:lang="it">N7b063fc7ddf14d818c33e4f2388570eab7</rdfs:label>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
